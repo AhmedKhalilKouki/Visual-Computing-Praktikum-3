@@ -29,8 +29,8 @@ public:
 private:
 	OpenGLWindow* m_window;
 	AssetManager m_assets;
-    ShaderProgram* m_shader;
-    GLuint vaoID, vboID, iboID;
+	ShaderProgram* m_shader;
+	GLuint vaoID, vboID, iboID;
 
 	Transform* cubeTrans = new Transform();
 
@@ -45,6 +45,7 @@ private:
 	Transform leftLeg;
 	Transform rightLeg;
 
-
+	Transform lightSourceTransform;
+	glm::vec3 lightColor;
 };
 
