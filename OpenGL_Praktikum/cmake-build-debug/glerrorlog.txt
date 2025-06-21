@@ -1,0 +1,2 @@
+An OpenGL error occured at file: "C:/Users/kouki/Documents/praktikum_2/OpenGL_Praktikum/src/Framework/Assets/ShaderProgram.cpp", line: 47:
+invalid operation
